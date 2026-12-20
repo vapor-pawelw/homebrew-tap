@@ -1,8 +1,8 @@
 cask "mergetether" do
-  version "2.0.1"
-  sha256 "6abb32505feb439e6eeaa2ea1acf1fafc10309d5ffee995f9a0dcc9a5c208347"
+  version "2.2.0"
+  sha256 "a5e2678e3df496c996e74487ec354761ded25261dc25f68c299ac3571de9ca69"
 
-  url "https://github.com/vapor-pawelw/merge-tether/releases/download/v2.0.1/MergeTether.dmg"
+  url "https://github.com/vapor-pawelw/merge-tether/releases/download/v2.2.0/MergeTether.dmg"
   name "MergeTether"
   desc "Menu-bar app that surfaces your GitLab to-do inbox via the glab CLI"
   homepage "https://github.com/vapor-pawelw/merge-tether"
